@@ -2,84 +2,26 @@
 
 **Open Research. Reproducible Science. Accessible Knowledge.**
 
-[简体中文](./README.zh-CN.md)
+[简体中文](./README.zh-CN.md) · [Project register](../README.md) · [Repository guide](../GOVERNANCE.md)
 
-Epistely is an independent open research initiative focused on
-education, psychology, research methods, and artificial intelligence.
+Epistely is an independent open research initiative in education, psychology and research methods. We focus on how researchers choose tools, check results and share enough detail for others to reproduce an analysis.
 
-Our mission is to make scientific research more transparent,
-reproducible, trustworthy, and accessible through open-source
-software, methodological innovation, and open education.
+## [Awesome AI Research Skills](https://github.com/Epistely/awesome-ai-research-skills)
 
-## What we work on
+Browse research skills across eight tasks. Each entry pairs the original instructions with a question you can use to check the output. Inclusion reflects a review of the instructions. Performance still needs to be tested.
 
-### Open Research
+[Browse by method](https://github.com/Epistely/awesome-ai-research-skills/blob/main/INDEX.md#methods) · [All worked examples](https://github.com/Epistely/awesome-ai-research-skills/blob/main/WORKFLOWS.md) · [Suggest a skill](https://github.com/Epistely/awesome-ai-research-skills/blob/main/CONTRIBUTING.md)
 
-We support transparent and reproducible research through
-open analysis code, research materials, simulation studies,
-and reproducibility resources.
+### Try an example without installing a skill
 
-Our research interests include:
+- [Check a meta-analysis](https://github.com/Epistely/awesome-ai-research-skills/blob/main/WORKFLOWS.md#wf03)
+- [Evaluate a school outreach activity](https://github.com/Epistely/awesome-ai-research-skills/blob/main/WORKFLOWS.md#wf06)
+- [Prepare a PISA analysis](https://github.com/Epistely/awesome-ai-research-skills/blob/main/WORKFLOWS.md#wf08)
 
-- Education and psychology
-- Science education and public engagement
-- Research synthesis and meta-analysis
-- Educational and psychological measurement
-- Computational modelling and simulation
-- Artificial intelligence in research and education
+## On the drawing board
 
-### Research Software
+We plan to publish a **computational reproduction template** for recording data sources, software environments and numerical discrepancies, followed by original modelling and analysis skills in **Epistely Skills**. **Epistely Evidence** is at the study design stage and will examine how to check claims against cited sources.
 
-We develop tools to support researchers throughout the
-research process, from literature discovery and evidence
-verification to statistical analysis and reporting.
+## Contribute
 
-### Trustworthy AI
-
-We investigate how artificial intelligence can support
-scientific work while preserving evidence accuracy,
-transparency, and methodological rigour.
-
-### Open Education
-
-We aim to make research methods, statistical knowledge,
-and scientific learning resources more accessible through
-open educational materials and practical tutorials.
-
-## Current priorities
-
-| Initiative | Focus | Status |
-|---|---|---|
-| Awesome AI Research Skills | Curated research tools and skills | In preparation |
-| Research Reproducibility Template | Reusable research project structure | Planned |
-| Epistely Skills | Open-source research skills | Planned |
-| Epistely Evidence | Scientific evidence verification | Research design |
-
-## Our principles
-
-- Transparency
-- Reproducibility
-- Evidence integrity
-- Accessibility
-- Responsible use of AI
-- Open collaboration
-
-## Get involved
-
-We welcome researchers, educators, students, and developers
-interested in improving how scientific knowledge is produced,
-evaluated, and shared.
-
-You can contribute by suggesting resources, reporting issues,
-improving documentation, and participating in open projects.
-
-## Project status
-
-Epistely is currently in its early stages of development.
-Projects and resources will be released progressively.
-
----
-
-**Epistely | 知弦**
-
-Open Research. Reproducible Science. Accessible Knowledge.
+[Report a catalogue issue](https://github.com/Epistely/awesome-ai-research-skills/issues) or propose an edit. Include the entry ID, the original source and your suggested change. Use synthetic examples to keep student records and confidential manuscripts private.
