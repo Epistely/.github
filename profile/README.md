@@ -1,6 +1,4 @@
-# Epistely
-
-**Open Research. Reproducible Science. Accessible Knowledge.**
+# ![Epistely — Open Research. Reproducible Science. Accessible Knowledge.](./assets/epistely-en.svg)
 
 [简体中文](./README.zh-CN.md) · [Project register](../README.md) · [Repository guide](../GOVERNANCE.md)
 
