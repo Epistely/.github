@@ -2,70 +2,26 @@
 
 **开放研究，可复现的科学，人人可及的知识。**
 
-[English](./README.md)
+[English](./README.md) · [项目索引](../README.zh-CN.md) · [仓库规范](../GOVERNANCE.zh-CN.md)
 
-知弦是一个关注教育学、心理学、研究方法与人工智能的
-独立开放科研倡议。
+知弦是一项独立的开放科研倡议，关注教育学、心理学与研究方法。我们关心研究者如何找到合适的工具、核对分析结果，以及如何让同行复现一项研究。
 
-我们希望通过开源软件、研究方法创新和开放教育，
-促进科学研究的透明性、可复现性、可信性与可及性。
+## [Awesome AI Research Skills](https://github.com/Epistely/awesome-ai-research-skills/blob/main/README.zh-CN.md)
 
-## 我们关注的领域
+这份科研技能目录按八类研究任务编排。每个条目都链接到原作者的说明，并给出一个核查结果的具体问题。收录仅表示已查阅说明，实际表现仍需验证。
 
-### 开放科研
+[按方法查找](https://github.com/Epistely/awesome-ai-research-skills/blob/main/INDEX.zh-CN.md#methods) · [全部实操案例](https://github.com/Epistely/awesome-ai-research-skills/blob/main/WORKFLOWS.zh-CN.md) · [推荐技能](https://github.com/Epistely/awesome-ai-research-skills/blob/main/CONTRIBUTING.md)
 
-通过开放研究代码、研究材料、计算模拟和科研复现资源，
-促进科学研究的透明与共享。
+### 无需安装即可练习
 
-主要研究方向包括：
+- [复核元分析结果](https://github.com/Epistely/awesome-ai-research-skills/blob/main/WORKFLOWS.zh-CN.md#wf03)
+- [评估学校科学外展活动](https://github.com/Epistely/awesome-ai-research-skills/blob/main/WORKFLOWS.zh-CN.md#wf06)
+- [准备 PISA 数据分析](https://github.com/Epistely/awesome-ai-research-skills/blob/main/WORKFLOWS.zh-CN.md#wf08)
 
-- 教育学与心理学
-- 科学教育与公众科学参与
-- 系统综述与元分析
-- 教育测量与心理测量
-- 计算建模与模拟研究
-- 人工智能与科研创新
+## 后续计划
 
-### 科研软件
-
-开发覆盖文献检索、证据核验、统计分析和研究报告的
-科研工具。
-
-### 可信人工智能
-
-研究人工智能如何在维护科学证据准确性、透明性和
-方法学严谨性的基础上支持科学研究。
-
-### 开放教育
-
-通过开放课程、学习资料和实践教程，
-降低研究方法与统计知识的学习门槛。
-
-## 当前建设计划
-
-| 项目 | 主要内容 | 状态 |
-|---|---|---|
-| Awesome AI Research Skills | 科研 AI 技能导航 | 筹备中 |
-| Research Reproducibility Template | 科研复现模板 | 规划中 |
-| Epistely Skills | 开源科研技能库 | 规划中 |
-| Epistely Evidence | 科学证据核验 | 研究设计 |
-
-## 我们的原则
-
-- 公开透明
-- 科研可复现
-- 科学证据完整性
-- 知识可及性
-- 负责任地使用人工智能
-- 开放合作
+我们计划用**计算复现模板**记录数据来源、运行环境和数值差异，随后整理原创建模与分析技能（**Epistely Skills**）。**Epistely Evidence** 仍在研究设计阶段，关注如何核对论文中的论断与引文证据。
 
 ## 参与贡献
 
-欢迎研究人员、教师、学生与开发者共同参与。
-
-你可以通过推荐资源、反馈问题、完善文档和参与
-开源项目支持知弦的发展。
-
----
-
-知弦目前处于初期建设阶段，各项资源与工具将逐步发布。
+欢迎[报告目录问题](https://github.com/Epistely/awesome-ai-research-skills/issues)或提交修订。请附上条目编号、原始来源和建议改法。举例时请使用模拟数据，避免公开学生记录和未公开稿件。
