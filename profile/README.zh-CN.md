@@ -1,10 +1,8 @@
-# 知弦 Epistely
-
-**开放研究，可复现的科学，人人可及的知识。**
+# ![Epistely — 开放研究，可复现的科学，人人可及的知识。](./assets/epistely-zh-CN.svg)
 
 [English](./README.md) · [项目索引](../README.zh-CN.md) · [仓库规范](../GOVERNANCE.zh-CN.md)
 
-知弦是一项独立的开放科研倡议，关注教育学、心理学与研究方法。我们关心研究者如何找到合适的工具、核对分析结果，以及如何让同行复现一项研究。
+Epistely 是一项独立的开放科研倡议，关注教育学、心理学与研究方法。我们关心研究者如何找到合适的工具、核对分析结果，以及如何让同行复现一项研究。
 
 ## [Awesome AI Research Skills](https://github.com/Epistely/awesome-ai-research-skills/blob/main/README.zh-CN.md)
 
