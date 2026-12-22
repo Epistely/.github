@@ -2,13 +2,19 @@
 
 [English](./README.md) · [项目索引](../README.zh-CN.md) · [仓库规范](../GOVERNANCE.zh-CN.md)
 
-Epistely 是一项独立的开放科研倡议，关注教育学、心理学与研究方法。我们关心研究者如何找到合适的工具、核对分析结果，以及如何让同行复现一项研究。
+Epistely 是一项独立的开放科研倡议，关注教育学、心理学与研究方法。我们帮助研究者寻找数据、选择分析工具、核对结果并记录复现步骤。
+
+## [Awesome Education Datasets](https://github.com/Epistely/awesome-education-datasets/blob/main/README.zh-CN.md)
+
+查找 30 个调查项目与统计系列的双语指南，了解测量指标、获取条件和相关研究。PISA 指南对照了 2000–2025 年九轮学生问卷中的部分题项和编码。使用数据前，请向提供方确认最新条款。
+
+[PISA 九轮对照](https://github.com/Epistely/awesome-education-datasets/blob/main/datasets/pisa.md) · [离线检索文件（下载后打开）](https://github.com/Epistely/awesome-education-datasets/blob/main/catalog.html) · [核查依据与限制](https://github.com/Epistely/awesome-education-datasets/blob/main/docs/evidence.md)
 
 ## [Awesome AI Research Skills](https://github.com/Epistely/awesome-ai-research-skills/blob/main/README.zh-CN.md)
 
 这份科研技能目录按八类研究任务编排。每个条目都链接到原作者的说明，并给出一个核查结果的具体问题。收录仅表示已查阅说明，实际表现仍需验证。
 
-[按方法查找](https://github.com/Epistely/awesome-ai-research-skills/blob/main/INDEX.zh-CN.md#methods) · [全部实操案例](https://github.com/Epistely/awesome-ai-research-skills/blob/main/WORKFLOWS.zh-CN.md) · [推荐技能](https://github.com/Epistely/awesome-ai-research-skills/blob/main/CONTRIBUTING.md)
+[按方法查找](https://github.com/Epistely/awesome-ai-research-skills/blob/main/INDEX.zh-CN.md#methods) · [全部实操案例](https://github.com/Epistely/awesome-ai-research-skills/blob/main/WORKFLOWS.zh-CN.md)
 
 ### 无需安装即可练习
 
@@ -22,4 +28,4 @@ Epistely 是一项独立的开放科研倡议，关注教育学、心理学与�
 
 ## 参与贡献
 
-欢迎[报告目录问题](https://github.com/Epistely/awesome-ai-research-skills/issues)或提交修订。请附上条目编号、原始来源和建议改法。举例时请使用模拟数据，避免公开学生记录和未公开稿件。
+请按项目查阅[数据库目录贡献指南](https://github.com/Epistely/awesome-education-datasets/blob/main/CONTRIBUTING.md)或[科研技能目录贡献指南](https://github.com/Epistely/awesome-ai-research-skills/blob/main/CONTRIBUTING.md)。请附上相关条目、原始来源和修改建议。举例时请使用模拟数据，避免公开学生记录和未公开稿件。

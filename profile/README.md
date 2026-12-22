@@ -2,13 +2,19 @@
 
 [简体中文](./README.zh-CN.md) · [Project register](../README.md) · [Repository guide](../GOVERNANCE.md)
 
-Epistely is an independent open research initiative in education, psychology and research methods. We focus on how researchers choose tools, check results and share enough detail for others to reproduce an analysis.
+Epistely is an independent open research initiative in education, psychology and research methods. We help researchers find data, choose analytical tools, check results and document how to reproduce an analysis.
+
+## [Awesome Education Datasets](https://github.com/Epistely/awesome-education-datasets)
+
+Explore bilingual guides to 30 studies and statistical series, including measures, access conditions and published research. The PISA guide compares selected student questionnaire items and codes across nine cycles from 2000 to 2025. Confirm current terms with the data provider before use.
+
+[Compare PISA cycles](https://github.com/Epistely/awesome-education-datasets/blob/main/datasets/pisa.md) · [Offline search (download and open)](https://github.com/Epistely/awesome-education-datasets/blob/main/catalog.html) · [Evidence and limitations](https://github.com/Epistely/awesome-education-datasets/blob/main/docs/evidence.md)
 
 ## [Awesome AI Research Skills](https://github.com/Epistely/awesome-ai-research-skills)
 
 Browse research skills across eight tasks. Each entry pairs the original instructions with a question you can use to check the output. Inclusion reflects a review of the instructions. Performance still needs to be tested.
 
-[Browse by method](https://github.com/Epistely/awesome-ai-research-skills/blob/main/INDEX.md#methods) · [All worked examples](https://github.com/Epistely/awesome-ai-research-skills/blob/main/WORKFLOWS.md) · [Suggest a skill](https://github.com/Epistely/awesome-ai-research-skills/blob/main/CONTRIBUTING.md)
+[Browse by method](https://github.com/Epistely/awesome-ai-research-skills/blob/main/INDEX.md#methods) · [All worked examples](https://github.com/Epistely/awesome-ai-research-skills/blob/main/WORKFLOWS.md)
 
 ### Try an example without installing a skill
 
@@ -22,4 +28,4 @@ We plan to publish a **computational reproduction template** for recording data 
 
 ## Contribute
 
-[Report a catalogue issue](https://github.com/Epistely/awesome-ai-research-skills/issues) or propose an edit. Include the entry ID, the original source and your suggested change. Use synthetic examples to keep student records and confidential manuscripts private.
+See the contribution guides for [education datasets](https://github.com/Epistely/awesome-education-datasets/blob/main/CONTRIBUTING.md) and [research skills](https://github.com/Epistely/awesome-ai-research-skills/blob/main/CONTRIBUTING.md). Include the entry, original source and proposed change. Use synthetic examples to keep student records and confidential manuscripts private.

@@ -6,9 +6,10 @@
 
 | 项目 | 分类 | 等级 | 状态 | 复核频率 |
 | --- | --- | --- | --- | --- |
-| [Awesome AI Research Skills](https://github.com/Epistely/awesome-ai-research-skills) | 01 科研资源 | S | 稳定（Stable） | 每周 |
+| [Awesome Education Datasets](https://github.com/Epistely/awesome-education-datasets/blob/main/README.zh-CN.md) | 01 科研资源 | A | 稳定（Stable） | 每月 |
+| [Awesome AI Research Skills](https://github.com/Epistely/awesome-ai-research-skills/blob/main/README.zh-CN.md) | 01 科研资源 | S | 稳定（Stable） | 每周 |
 
-技能目录的等级和状态描述目录本身的维护情况。各项技能的适用条件和验证范围请参阅[目录说明](https://github.com/Epistely/awesome-ai-research-skills/blob/main/README.zh-CN.md)。
+等级和状态适用于目录本身。选择数据时，请查阅[核查依据与限制](https://github.com/Epistely/awesome-education-datasets/blob/main/docs/evidence.md)，并向提供方确认使用条款。选择技能时，请参阅[目录说明](https://github.com/Epistely/awesome-ai-research-skills/blob/main/README.zh-CN.md)，并针对具体任务验证结果。
 
 ## 组织维护
 
