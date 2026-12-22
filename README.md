@@ -6,9 +6,10 @@ This register covers public Epistely projects. Maintainers update both editions 
 
 | Project | Category | Tier | Status | Review |
 | --- | --- | --- | --- | --- |
+| [Awesome Education Datasets](https://github.com/Epistely/awesome-education-datasets) | 01 Research resources | A | Stable | Monthly |
 | [Awesome AI Research Skills](https://github.com/Epistely/awesome-ai-research-skills) | 01 Research resources | S | Stable | Weekly |
 
-The tier and status describe the catalogue. See the [catalogue notes](https://github.com/Epistely/awesome-ai-research-skills/blob/main/README.md) for the scope of the review of individual skills.
+Tiers and status apply to the catalogues. When choosing data, review the [evidence and limitations](https://github.com/Epistely/awesome-education-datasets/blob/main/docs/evidence.md) and confirm terms with the provider. When choosing a skill, read the [catalogue notes](https://github.com/Epistely/awesome-ai-research-skills/blob/main/README.md) and test the output on your task.
 
 ## Organisation maintenance
 
