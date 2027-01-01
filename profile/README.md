@@ -4,6 +4,10 @@
 
 Epistely is an independent open research initiative in education, psychology and research methods. We help researchers find data, choose analytical tools, check results and document how to reproduce an analysis.
 
+[Epistely website](https://epistely.com/) · [Research tools](https://epistely.com/research-tools.html)
+
+**Can you find ST329Q01JA in the student file?** Open the [PISA 2025 Variable Finder](https://epistely.com/pisa-2025.html) and look up `ST329`. The prompt appears in both the 2022 and 2025 questionnaires, but the student files have no column with that exact name. Check the codebook before writing an import script.
+
 ## [Awesome Education Datasets](https://github.com/Epistely/awesome-education-datasets)
 
 Explore bilingual guides to 30 studies and statistical series, including measures, access conditions and published research. The PISA guide compares selected student questionnaire items and codes across nine cycles from 2000 to 2025. Confirm current terms with the data provider before use.
