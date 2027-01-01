@@ -4,6 +4,10 @@
 
 Epistely 是一项独立的开放科研倡议，关注教育学、心理学与研究方法。我们帮助研究者寻找数据、选择分析工具、核对结果并记录复现步骤。
 
+[Epistely 中文官网](https://epistely.com/zh-index.html) · [科研工具](https://epistely.com/zh-research-tools.html)
+
+**为什么在学生数据里找不到 ST329Q01JA？** 打开 [PISA 2025 变量查询](https://epistely.com/zh-pisa-2025.html)，搜索 `ST329`。2022 和 2025 两轮问卷都有这条提示语，两轮学生数据表中却都没有同名列。写导入脚本前，请先核对代码簿。
+
 ## [Awesome Education Datasets](https://github.com/Epistely/awesome-education-datasets/blob/main/README.zh-CN.md)
 
 查找 30 个调查项目与统计系列的双语指南，了解测量指标、获取条件和相关研究。PISA 指南对照了 2000–2025 年九轮学生问卷中的部分题项和编码。使用数据前，请向提供方确认最新条款。
